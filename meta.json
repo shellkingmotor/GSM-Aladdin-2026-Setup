@@ -1,0 +1,25 @@
+{
+  "repo": "gsm-aladdin-2026-setup",
+  "product": "GSM Aladdin 2026 Setup",
+  "product_title": "GSM Aladdin 2026 Setup",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "gsm-aladdin",
+    "gsm-app",
+    "gsm-2026",
+    "device-flashing",
+    "mobile-service",
+    "firmware-tools",
+    "how-to-install-gsm",
+    "how-to-setup-gsm",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art"
+}
